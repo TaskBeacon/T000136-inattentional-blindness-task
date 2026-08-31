@@ -1,0 +1,46 @@
+task_id: T000136
+generated_at: '2026-08-31T00:09:25Z'
+selection_policy: provided_source_plus_supporting_literature
+citation_threshold: 100
+papers:
+- id: MACK_ROCK_1998
+  title: 'Inattentional Blindness: An Overview (Chapter One)'
+  authors:
+  - Arien Mack
+  - Irvin Rock
+  year: 1998
+  journal: MIT Press1998; PSYCHE5(3),1999 author chapter
+  doi_or_url: https://journalpsyche.org/files/0xaa59.pdf
+  citation_count: 0
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - primary_protocol_source
+  - New School Table1
+  - 200ms cross and1500ms mask
+  - one critical trial
+  - attention control
+  parameter_bindings: {}
+  notes: Author chapter of supplied1998 book, PSYCHE1999. Original publisher landing
+    page unavailable; citation_count0 means unqueried, not measured zero. Provided-source
+    mode waives citation filter.
+  citation_count_status: not_queried
+- id: KREITZ_2015
+  title: Inattentional Blindness and Individual Differences in Cognitive Abilities
+  authors:
+  - Kreitz C
+  - Furley P
+  - Memmert D
+  - Simons DJ
+  year: 2015
+  journal: PLOS ONE
+  doi_or_url: https://doi.org/10.1371/journal.pone.0134675
+  citation_count: 0
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - gray square
+  - awareness and forced-choice criteria
+  parameter_bindings: {}
+  notes: Citation count unqueried. No staircase/near-far design adopted.
+  citation_count_status: not_queried

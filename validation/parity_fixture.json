@@ -1,0 +1,1775 @@
+{
+  "plans": {
+    "101": [
+      "baseline|1|168|192|0",
+      "baseline|2|192|180|0",
+      "critical|3|192|180|3",
+      "divided_baseline|4|180|168|0",
+      "divided_baseline|5|192|168|0",
+      "divided_target|6|168|192|4",
+      "full_baseline|7|192|180|0",
+      "full_baseline|8|180|192|0",
+      "full_target|9|192|180|4"
+    ],
+    "136": [
+      "baseline|1|168|180|0",
+      "baseline|2|192|168|0",
+      "critical|3|192|180|3",
+      "divided_baseline|4|192|168|0",
+      "divided_baseline|5|180|192|0",
+      "divided_target|6|192|180|1",
+      "full_baseline|7|192|180|0",
+      "full_baseline|8|168|180|0",
+      "full_target|9|168|180|3"
+    ],
+    "500": [
+      "baseline|1|180|168|0",
+      "baseline|2|180|192|0",
+      "critical|3|168|180|2",
+      "divided_baseline|4|168|192|0",
+      "divided_baseline|5|168|192|0",
+      "divided_target|6|180|168|2",
+      "full_baseline|7|192|168|0",
+      "full_baseline|8|168|180|0",
+      "full_target|9|168|180|3"
+    ],
+    "999": [
+      "baseline|1|192|168|0",
+      "baseline|2|168|192|0",
+      "critical|3|168|192|4",
+      "divided_baseline|4|180|168|0",
+      "divided_baseline|5|180|168|0",
+      "divided_target|6|192|168|3",
+      "full_baseline|7|192|168|0",
+      "full_baseline|8|168|180|0",
+      "full_target|9|192|180|1"
+    ]
+  },
+  "probes": [
+    {
+      "awareness": null,
+      "shape": null,
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": null,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": null,
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": null,
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": null,
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": null,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": null,
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "1",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": true,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "1",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "1",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "1",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": true,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "1",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "2",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "2",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "2",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "2",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "2",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "3",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "3",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "3",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "3",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "3",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "4",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "4",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "4",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "4",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": null,
+      "shape": "4",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": null,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": null,
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": null,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": null,
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": null,
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": null,
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": null,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": null,
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "1",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": true,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "1",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "1",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "1",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": true,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "1",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "2",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "2",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "2",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "2",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "2",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "3",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "3",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "3",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "3",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "3",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "4",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "4",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "4",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "4",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": true
+      }
+    },
+    {
+      "awareness": "1",
+      "shape": "4",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": true,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": null,
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": null,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": null,
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": null,
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": null,
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": null,
+        "location_correct": true,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": null,
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": null,
+        "location_correct": false,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "1",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": true,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "1",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "1",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "1",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": true,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "1",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": true,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "2",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "2",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "2",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "2",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "2",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "3",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "3",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "3",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "3",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "3",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "4",
+      "location": null,
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": null,
+        "probes_complete": false,
+        "operational_noticing": null
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "4",
+      "location": "1",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "4",
+      "location": "2",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "4",
+      "location": "3",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": true,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    },
+    {
+      "awareness": "2",
+      "shape": "4",
+      "location": "4",
+      "spec": {
+        "condition_kind": "critical",
+        "ordinal": 3,
+        "horizontal_px": 192,
+        "vertical_px": 180,
+        "quadrant": 3,
+        "target_present": true,
+        "cross_required": true,
+        "attention_state": "inattention",
+        "display_id": "cross_192_180_3"
+      },
+      "expected": {
+        "awareness_report": false,
+        "identity_correct": false,
+        "location_correct": false,
+        "probes_complete": true,
+        "operational_noticing": false
+      }
+    }
+  ]
+}

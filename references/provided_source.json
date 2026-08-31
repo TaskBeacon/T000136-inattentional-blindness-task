@@ -1,0 +1,29 @@
+{
+  "id": "MACK_ROCK_1998",
+  "title": "Inattentional Blindness",
+  "authors": [
+    "Arien Mack",
+    "Irvin Rock"
+  ],
+  "year": 1998,
+  "journal": "MIT Press",
+  "doi_or_url": "https://mitpress.mit.edu/9780262133395/inattentional-blindness/",
+  "citation_count": 0,
+  "is_high_impact": false,
+  "open_access": null,
+  "used_for": [
+    "primary_protocol_source",
+    "task_workflow",
+    "stimulus_specification",
+    "timing_parameters"
+  ],
+  "parameter_bindings": {},
+  "notes": "User-supplied1998book source. Publisher retrieval failed; book access status unverified. Public author chapter at journalpsyche.org/files/0xaa59.pdf was read. Citation count not queried.",
+  "source_kind": "url+methods_text",
+  "source_locator": "https://mitpress.mit.edu/9780262133395/inattentional-blindness/",
+  "attachments": {
+    "paper_pdf": null,
+    "methods_path": "references/provided_methods.md"
+  },
+  "citation_count_status": "not_queried"
+}

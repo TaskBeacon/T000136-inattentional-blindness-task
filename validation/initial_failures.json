@@ -1,0 +1,30 @@
+[
+  {
+    "check": "edit_tool",
+    "result": "apply_patch rejected delete/add same path; no files changed; rewritten safely"
+  },
+  {
+    "check": "standard_initial",
+    "result": "FAIL six missing backticked condition tokens in stimulus mapping; all four logic tests passed; documentation repaired without protocol changes"
+  },
+  {
+    "check": "TAPS_initial",
+    "result": "FAIL three diagnostic configs9==base9 violate require_shorter_than_base; intact9trial protocol retained pending approved contract extension"
+  },
+  {
+    "check": "native_human_startup_initial",
+    "result": "Semantic canaries PASS, ordinary startup failed when TaskSettings printed Chinese output filename to cp1252 redirected stdout. Use neutral ASCII internal task_name with Chinese participant_title. Initial log retained."
+  },
+  {
+    "stage": "prepush validator default old contracts",
+    "status": "FAIL",
+    "evidence": "taps_prepush.log",
+    "resolution": "Explicit published TAPS14708ff contracts root, 7PASS7WARN0FAIL; no task/protocol change."
+  },
+  {
+    "stage": "prepush pytest invoked from workspace cwd",
+    "status": "FAIL",
+    "evidence": "pytest_prepush.log",
+    "resolution": "Run canonical tests from task cwd;4PASS in pytest_prepush_taskcwd.log. Task code unchanged."
+  }
+]

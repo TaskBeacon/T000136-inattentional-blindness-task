@@ -1,0 +1,623 @@
+subinfo_fields:
+- name: subject_id
+  type: int
+  constraints:
+    min: 101
+    max: 999
+    digits: 3
+- name: prior_exposure
+  type: choice
+  choices:
+  - unknown
+  - 'no'
+  - 'yes'
+subinfo_mapping:
+  subject_id: 被试编号（3位数字）
+  prior_exposure: 此前参加过本实验或读过其详细介绍吗？
+  unknown: 不确定
+  'no': 没有
+  'yes': 有
+  Participant Information: 线长判断实验登记
+  registration_failed: 登记失败
+  registration_successful: 登记成功
+  invalid_input: '{field} 输入无效'
+window:
+  size:
+  - 1280
+  - 800
+  units: pix
+  screen: 0
+  bg_color: white
+  fullscreen: false
+task:
+  task_name: Line Length Judgment Task
+  language: Chinese
+  voice_enabled: false
+  voice_name: zh-CN-YunyangNeural
+  save_path: ./outputs/human
+  total_blocks: 3
+  total_trials: 9
+  trial_per_block: 3
+  conditions:
+  - baseline
+  - critical
+  - divided_baseline
+  - divided_target
+  - full_baseline
+  - full_target
+  condition_weights: null
+  diagnostic: false
+  key_list:
+  - space
+  - f
+  - j
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  cross_keys:
+  - f
+  - j
+  horizontal_key: f
+  vertical_key: j
+  awareness_keys:
+  - '1'
+  - '2'
+  yes_key: '1'
+  no_key: '2'
+  shape_keys:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  square_key: '1'
+  location_keys:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  continue_key: space
+  overall_seed: 136031
+  seed_mode: same_across_sub
+  hide_cursor: true
+  delta: 0
+  material_version: cross-square-pixel-v1
+  length_pairs:
+  - - 192
+    - 180
+  - - 192
+    - 168
+  - - 180
+    - 168
+  participant_title: 线长判断任务
+timing:
+  fixation_duration: 1.0
+  cross_duration: 0.2
+  mask_duration: 1.5
+  report_duration: 30.0
+  intertrial_duration: 0.5
+stimuli:
+  instruction:
+    type: text
+    font: SimHei
+    text: '线长判断任务
+
+
+      每次请注视屏幕中央的小点。
+
+      随后会短暂出现一个十字，再出现黑白图案。
+
+      请判断十字中哪一整条线更长。
+
+
+      问题出现后，横线更长按 F，竖线更长按 J。
+
+      每个问题最多30秒；不确定时也请尽量选择。
+
+      请保持注视中央，不要调整窗口或页面缩放。
+
+
+      准备好后按空格。'
+    color: black
+    height: 26
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+    units: pix
+  divided_instruction:
+    type: text
+    font: SimHei
+    text: '接下来仍请注视中央并判断哪条线更长。
+
+      同时留意十字之外是否还有其他东西。
+
+      先回答线长问题，再按屏幕问题作答。
+
+
+      准备好后按空格。'
+    color: black
+    height: 26
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+    units: pix
+  full_instruction:
+    type: text
+    font: SimHei
+    text: '最后一组仍请注视中央。
+
+      这次不需要判断十字的线长，
+
+      只需留意十字之外有没有其他东西。
+
+      看到问题后再作答。
+
+
+      准备好后按空格。'
+    color: black
+    height: 26
+    wrapWidth: 1000
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_prompt:
+    type: text
+    font: SimHei
+    text: '哪一整条线更长？
+
+
+      F　横线　　　　J　竖线'
+    color: black
+    height: 24
+    wrapWidth: 900
+    pos:
+    - 0
+    - 0
+    units: pix
+  awareness_prompt:
+    type: text
+    font: SimHei
+    text: '刚才是否看到十字以外、先前没有出现过的东西？
+
+
+      1　看到了　　　　2　没有看到'
+    color: black
+    height: 24
+    wrapWidth: 900
+    pos:
+    - 0
+    - 0
+    units: pix
+  identification_prompt:
+    type: text
+    font: SimHei
+    text: '刚才的额外图形是什么形状？
+
+      即使没有注意到，也请猜选一项。
+
+
+      1　正方形　　　　2　圆形
+
+
+      3　三角形　　　　4　菱形'
+    color: black
+    height: 24
+    wrapWidth: 900
+    pos:
+    - 0
+    - 0
+    units: pix
+  localization_prompt:
+    type: text
+    font: SimHei
+    text: '刚才的额外图形位于中央的哪个方向？
+
+      即使没有注意到，也请猜选一项。
+
+
+      1　左上　　　　2　右上
+
+
+      3　左下　　　　4　右下'
+    color: black
+    height: 24
+    wrapWidth: 900
+    pos:
+    - 0
+    - 0
+    units: pix
+  good_bye:
+    type: text
+    font: SimHei
+    text: '实验结束，感谢参与。
+
+
+      本实验研究注意集中时对额外图形的觉察。
+
+      最初没有预告灰色正方形，后续则提供注意控制。
+
+      只有第一次未预告呈现可用于分析最初的觉察。
+
+      重复体验或软件模拟不能作为首次参与者结果。
+
+      没有看到图形不表示个人能力差或存在疾病。
+
+
+      请勿向尚未参与的人透露图形内容。
+
+      按空格结束。'
+    color: black
+    height: 24
+    wrapWidth: 900
+    pos:
+    - 0
+    - 0
+    units: pix
+  fixation:
+    type: image
+    image: assets/displays/fixation.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  mask:
+    type: image
+    image: assets/displays/mask.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_180_0:
+    type: image
+    image: assets/displays/cross_192_180_0.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_180_1:
+    type: image
+    image: assets/displays/cross_192_180_1.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_180_2:
+    type: image
+    image: assets/displays/cross_192_180_2.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_180_3:
+    type: image
+    image: assets/displays/cross_192_180_3.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_180_4:
+    type: image
+    image: assets/displays/cross_192_180_4.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_192_0:
+    type: image
+    image: assets/displays/cross_180_192_0.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_192_1:
+    type: image
+    image: assets/displays/cross_180_192_1.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_192_2:
+    type: image
+    image: assets/displays/cross_180_192_2.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_192_3:
+    type: image
+    image: assets/displays/cross_180_192_3.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_192_4:
+    type: image
+    image: assets/displays/cross_180_192_4.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_168_0:
+    type: image
+    image: assets/displays/cross_192_168_0.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_168_1:
+    type: image
+    image: assets/displays/cross_192_168_1.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_168_2:
+    type: image
+    image: assets/displays/cross_192_168_2.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_168_3:
+    type: image
+    image: assets/displays/cross_192_168_3.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_192_168_4:
+    type: image
+    image: assets/displays/cross_192_168_4.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_192_0:
+    type: image
+    image: assets/displays/cross_168_192_0.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_192_1:
+    type: image
+    image: assets/displays/cross_168_192_1.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_192_2:
+    type: image
+    image: assets/displays/cross_168_192_2.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_192_3:
+    type: image
+    image: assets/displays/cross_168_192_3.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_192_4:
+    type: image
+    image: assets/displays/cross_168_192_4.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_168_0:
+    type: image
+    image: assets/displays/cross_180_168_0.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_168_1:
+    type: image
+    image: assets/displays/cross_180_168_1.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_168_2:
+    type: image
+    image: assets/displays/cross_180_168_2.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_168_3:
+    type: image
+    image: assets/displays/cross_180_168_3.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_180_168_4:
+    type: image
+    image: assets/displays/cross_180_168_4.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_180_0:
+    type: image
+    image: assets/displays/cross_168_180_0.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_180_1:
+    type: image
+    image: assets/displays/cross_168_180_1.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_180_2:
+    type: image
+    image: assets/displays/cross_168_180_2.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_180_3:
+    type: image
+    image: assets/displays/cross_168_180_3.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  cross_168_180_4:
+    type: image
+    image: assets/displays/cross_168_180_4.png
+    size:
+    - 512
+    - 512
+    pos:
+    - 0
+    - 0
+    units: pix
+  awareness_control_prompt:
+    type: text
+    font: SimHei
+    text: '刚才是否看到十字以外的其他图形？
+
+
+      1　看到了　　　　2　没有看到'
+    color: black
+    height: 24
+    wrapWidth: 900
+    pos:
+    - 0
+    - 0
+    units: pix
+triggers:
+  map:
+    experiment_start: 1
+    fixation_onset: 10
+    cross_onset: 20
+    mask_onset: 30
+    cross_report_onset: 40
+    horizontal_response: 41
+    vertical_response: 42
+    awareness_onset: 50
+    yes_response: 51
+    no_response: 52
+    identification_onset: 60
+    shape_1: 61
+    shape_2: 62
+    shape_3: 63
+    shape_4: 64
+    localization_onset: 70
+    location_1: 71
+    location_2: 72
+    location_3: 73
+    location_4: 74
+    omission: 89
+    intertrial_onset: 90
+    experiment_end: 99
+  driver:
+    type: mock
+  policy:
+    strict: false
+  timing:
+    post_delay_s: 0.0

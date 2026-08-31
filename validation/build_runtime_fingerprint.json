@@ -1,0 +1,8 @@
+{
+  "native": "43e52fbfb5900e894d51ee7551cae971bb01f34e",
+  "web": "91d0537eb874933cb504fe675203c83b598c1514",
+  "python": "D:/Python310/python.exe",
+  "canonical": "T000136-inattentional-blindness-task",
+  "checks": "standard/qa/scripted/sampler passed; initial TAPS failed indivisible9trial equality, candidate policy validation passed pending publication",
+  "initial_test_skip": "Windows symlink privilege absent; replaced test with real junction escape check; final48tests no skips"
+}

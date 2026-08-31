@@ -1,0 +1,15 @@
+
+=================================== ERRORS ====================================
+__ ERROR collecting T000136-inattentional-blindness-task/tests/test_logic.py __
+ImportError while importing test module 'E:\Taskbeacon\T000136-inattentional-blindness-task\tests\test_logic.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\Python310\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+T000136-inattentional-blindness-task\tests\test_logic.py:6: in <module>
+    from src.utils import make_schedule,decode,primary_score,probe_score,reserve_exposure
+E   ModuleNotFoundError: No module named 'src'
+=========================== short test summary info ===========================
+ERROR T000136-inattentional-blindness-task/tests/test_logic.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.30s

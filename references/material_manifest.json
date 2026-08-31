@@ -1,0 +1,226 @@
+{
+  "cross_168_180_0.png": {
+    "sha256": "4edc79a8242271ac9c541f3dff684efe582a57990cd7f9be59a36ce5648b3c30",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_180_1.png": {
+    "sha256": "777f9db7e4a6597f590eade8fdb71fccac9d763abef31ab590d4b5838791b026",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_180_2.png": {
+    "sha256": "a01708f6074f7ada32f188c3a24f8de97e2b7c0b9c7bb23790045fdc8e4c7b6a",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_180_3.png": {
+    "sha256": "78e4a03a38d7f7ca003f982464bd95df34f887ae7088d522d6083956980caf54",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_180_4.png": {
+    "sha256": "e794c0023a37845a49ef234422bb302a2f21c4ea297ea1c20dbdcb2584b5838f",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_192_0.png": {
+    "sha256": "0d958992388e37c08f2cba756fe235190ff700fde032c53e79e2f7ace1bf25f7",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_192_1.png": {
+    "sha256": "69e07f4e26de003df0a140b8dffcecae5ae57324c5026bacffc445e3812338b4",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_192_2.png": {
+    "sha256": "5a04da724956ecb77a1d5907b63d39b9ca259e7c315348042eeed146acf5e15a",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_192_3.png": {
+    "sha256": "2c1d1b6121c08e0bbe2c38145c353b1fd9d729982d5ecad1043586e6650525ca",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_168_192_4.png": {
+    "sha256": "638e192f022afc5a4f13233351091cadaf21f968b7f0ef1265071d6a172b677c",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_168_0.png": {
+    "sha256": "98d2342f0df3c2df7841182e35874a6ea14faa0c12bd43bd853b5e709dc3fe59",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_168_1.png": {
+    "sha256": "9ee762b2f0a1d022e8ada60ccaf03a1728e757bc5d824ad380b0ef740948c3e4",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_168_2.png": {
+    "sha256": "fdc7dfe79010305b0afcca96ceaa59570425b8a301b39d705a633553f75046d1",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_168_3.png": {
+    "sha256": "8b4d9540312d89185976b0cfdb4b41af99c524078d5af5961ec31c7abfafb9f1",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_168_4.png": {
+    "sha256": "ae866c45c07ae09d06bb6fe9d2c6bda25cf53351a352a6ebc258c4207caffd45",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_192_0.png": {
+    "sha256": "a3c1f20e5d90e09a666812be28cbcbd48cbd24766204d58bedc5b8001a0f642c",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_192_1.png": {
+    "sha256": "b7de4880b70ff9911df17b8dc3dab7ff863cfb2c34cc1fdc6aa789e599459706",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_192_2.png": {
+    "sha256": "7d4573d99e6a01e6436e13e4d9a7b341a693ecbcee671a5d3433e27ad66b1973",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_192_3.png": {
+    "sha256": "d06456e4ce91dc7a2da935f69d63c19246086343ee0c3dc572bd601640836f3d",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_180_192_4.png": {
+    "sha256": "063557773dc0e520ae1327dcbdf179fa10d082ccb06479cfbed3d088f55c36fa",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_168_0.png": {
+    "sha256": "8a22648bd2addc0aca669c3a0888cf79b7dff62b86e7e259f97250a89a5ae39d",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_168_1.png": {
+    "sha256": "431655ea4a1abbb73176afab0a1c8ed80c4fc26776a485ccf5ec45bded290f9c",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_168_2.png": {
+    "sha256": "1089684988294f6b1e93c3a9430906cf719228046b07cc7979518f0c1f74bb98",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_168_3.png": {
+    "sha256": "ecbf780d7aeb6a2369a19f7f1777b4ef41d991559f38a66eef547f0f9cebd7e0",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_168_4.png": {
+    "sha256": "efe54595e0a5b3b332ef52eabd3e757bfaa512939f0ba8dd333660e6a44f8b56",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_180_0.png": {
+    "sha256": "9c4e1cb593b6eb3b73ab8bc0372f0332f542b3bf5690738b81a9538de199fc13",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_180_1.png": {
+    "sha256": "be75478b257eb51bad8bc22a63a2f92f115706325555decd77dfd634b454cbea",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_180_2.png": {
+    "sha256": "250afdb1b843250595c944ab67a57cc1c391533d1059fb967be98ac62d86dea1",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_180_3.png": {
+    "sha256": "b828be72de2c549bea4a659274e72fc56d63931694ffe41ab95955dac63dd993",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "cross_192_180_4.png": {
+    "sha256": "4d60ef874f0542c99246cb93af909e296efe2b045f311f02c8892f96a5f06f0f",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "fixation.png": {
+    "sha256": "57eff9049147e60a4c3310ce0c47b1d7585fab3fc847dcd4f14e3dbf876e2272",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "mask.png": {
+    "sha256": "c7219160f0a1a5c5729df4b01ae7c3acadae971bf48e505fbc927191ca51b739",
+    "size": [
+      512,
+      512
+    ]
+  }
+}

@@ -3,8 +3,11 @@ import random
 from pathlib import Path
 
 def make_schedule(settings):
-    sid=int(settings.subject_id)
-    if not 101<=sid<=999:raise ValueError('subject_id must be101..999')
+    if (settings.total_blocks, settings.trial_per_block, settings.total_trials) != (3, 3, 9):
+        raise ValueError('Three ordered blocks of three trials are required')
+    sid = int(settings.subject_id)
+    if not 101 <= sid <= 999 or str(sid) != str(settings.subject_id):
+        raise ValueError('subject_id must be a three-digit integer from 101 to 999')
     rng=random.Random(int(settings.overall_seed)+sid);labels=[]
     first=rng.randrange(2)
     for block,kind in enumerate(['inattention','divided','full']):
@@ -47,9 +50,16 @@ def reserve_exposure(root,subject_id,prior_exposure,diagnostic):
     return dict(prior_exposure=prior_exposure,repeat_subject_id=repeated,naive_eligible=prior_exposure=='no' and not repeated,exposure_recorded=True)
 
 def summarize(rows):
-    primary=[r for r in rows if r.get('cross_required')]
-    critical=next(r for r in rows if r['condition_kind']=='critical')
-    full=next(r for r in rows if r['condition_kind']=='full_target')
+    expected = ('baseline', 'baseline', 'critical', 'divided_baseline', 'divided_baseline',
+                'divided_target', 'full_baseline', 'full_baseline', 'full_target')
+    if len(rows) != len(expected) or any(
+        row.get('ordinal') != i or row.get('condition_kind') != kind
+        or row.get('target_present') is not (i in (3, 6, 9))
+        or row.get('cross_required') is not (i <= 6)
+        for i, (row, kind) in enumerate(zip(rows, expected), 1)
+    ):
+        raise ValueError('Complete ordered nine-trial protocol required for session summary')
+    primary, critical, full = rows[:6], rows[2], rows[8]
     return dict(n_trials=len(rows),unexpected_trial_count=1,diagnostic=critical['diagnostic'],naive_eligible=critical['naive_eligible'],
         primary_correct=sum(r.get('primary_correct') is True for r in primary),primary_trials=len(primary),
         critical_awareness=critical.get('awareness_report'),critical_identity=critical.get('identity_correct'),critical_location=critical.get('location_correct'),

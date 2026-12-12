@@ -3,13 +3,14 @@ from .utils import decode,primary_score,probe_score
 
 def run_trial(win,kb,settings,condition,stim_bank,trigger_runtime,block_id=None,block_idx=None):
     spec=decode(condition);trial_id=next_trial_id()
-    row=dict(trial_id=trial_id,block_id=block_id,block_idx=block_idx,condition=condition,**spec,
+    row=dict(subject_id=int(settings.subject_id), run_mode=settings.run_mode, schedule_seed=settings.schedule_seed,
+             trial_id=trial_id,block_id=block_id,block_idx=block_idx,condition=condition,**spec,
              **settings.exposure,diagnostic=settings.diagnostic,physical_calibration=False,material_version=settings.material_version)
     def unit(phase,stim=None,keys=(),duration=None):
         u=StimUnit(phase,win,kb,runtime=trigger_runtime)
         if stim:u.add_stim(stim_bank.get(stim))
         set_trial_context(u,trial_id=trial_id,phase=phase,deadline_s=duration,valid_keys=list(keys),block_id=block_id,
-                          condition_id=spec['condition_kind'],stim_id=spec['display_id'],task_factors=spec)
+                          condition_id=spec['condition_kind'],stim_id=stim,task_factors=spec)
         return u
     for phase,stim,duration in [('fixation','fixation',settings.fixation_duration),('cross',spec['display_id'],settings.cross_duration),('mask','mask',settings.mask_duration)]:
         unit(phase,stim,duration=duration).show(duration=duration,onset_trigger=settings.triggers[phase+'_onset']).to_dict(row)

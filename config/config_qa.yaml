@@ -636,6 +636,9 @@ qa:
   acceptance_criteria:
     required_columns:
     - trial_id
+    - subject_id
+    - schedule_seed
+    - run_mode
     - condition
     - condition_kind
     - target_present

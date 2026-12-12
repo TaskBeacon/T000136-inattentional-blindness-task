@@ -18,12 +18,18 @@ def run(options):
     with runtime_context(ctx) if ctx else nullcontext():
         subject={'subject_id':136,'prior_exposure':'yes'} if ctx else SubInfo(cfg['subform_config']).collect()
         settings=TaskSettings.from_dict(cfg['task_config']);settings.add_subinfo(subject)
-        settings.diagnostic=bool(ctx) or bool(settings.diagnostic)
+        settings.run_mode = options.mode
+        settings.diagnostic = bool(ctx) or bool(settings.diagnostic)
+        if not ctx and ('qa' in cfg['raw'] or 'sim' in cfg['raw'] or settings.diagnostic):
+            raise ValueError('Human sessions require the research configuration')
         if ctx:
             ctx.output_dir.mkdir(parents=True,exist_ok=True)
             settings.res_file=str(ctx.output_dir/('qa_trace.csv' if options.mode=='qa' else 'sim_trace.csv'))
             settings.log_file=str(ctx.output_dir/'psychopy.log');settings.json_file=str(ctx.output_dir/'settings.json')
-        labels=make_schedule(settings);settings.triggers=cfg['trigger_config']
+        labels = make_schedule(settings)
+        settings.schedule_seed = int(settings.overall_seed) + int(settings.subject_id)
+        settings.assigned_conditions = labels
+        settings.triggers = cfg['trigger_config']
         trigger_runtime=initialize_triggers(mock=True) if ctx else initialize_triggers(cfg)
         win,kb=initialize_exp(settings)
         try:

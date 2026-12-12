@@ -7,7 +7,7 @@
 | URL / Repository |https://github.com/TaskBeacon/T000136-inattentional-blindness-task |
 | Short Description |One unannounced square during line-length judgment, then attention controls |
 | Created By |TaskBeacon |
-| Date Updated |2026-08-31 |
+| Date Updated |2026-12-12 |
 | PsyFlow Version |Published43e52fb or compatible newer release |
 | PsychoPy Version |2025.2.4 |
 | Modality |Behavioral, keyboard |
@@ -111,6 +111,8 @@ Triggers (behavioral mock only)
 | omission/intertrial |89/90 |
 
 Run `python main.py human`, `psyflow-qa . --config config/config_qa.yaml --no-maturity-update`, or `python main.py sim --config config/config_sampler_sim.yaml`. Native CSV has one logical trial per row; prefixed phase fields and synthetic event logs retain detail. Summary JSON keeps the critical observation separate from full attention. QA/sim always set diagnostic=true and naive_eligible=false; they never touch human exposure markers. Outputs and markers are excluded from git.
+
+Each row records the pseudonymous subject_id, run_mode, and schedule_seed (136031 + subject_id). Replay the ordered plan with schedule_seed, not the unused sequential BlockUnit seeds. The trial display_id identifies the cross. The phase stim_id identifies the actual image or prompt and is empty for the blank interval. Only the complete ordered nine-trial sequence can produce a session summary. Omissions remain valid missing observations within that sequence. Native modes are human, qa and sim. Human mode rejects diagnostic, QA and simulation profiles.
 
 ## 4. Methods (for academic publication)
 

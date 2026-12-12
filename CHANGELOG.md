@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## Unreleased - 2026-12-12
+
+### Changed
+- Export subject ID, run mode and participant-specific schedule seed with every trial.
+
+### Fixed
+- Record the stimulus presented in each phase and reject incomplete or inconsistent session sequences.
+- Reject diagnostic or simulation configurations in human mode.
+
 ## [0.1.0] - 2026-08-31
 
 ### Added
